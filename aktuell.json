@@ -6,7 +6,7 @@
    "version": "1.6.1",
    "datum": "30.12.2026",
    "punkte": [
-    "Neues App-Symbol für Android"
+    "Neues Symbol für Android und Windows"
    ]
   },
   {
@@ -41,14 +41,14 @@
  ],
  "paket": {
   "url": "spiel-1.6.1.pak",
-  "groesse": 12874423,
-  "sha256": "25671e8989598994531757bfe68e7ac8a297e6b1e9fdf83cddabf86218a11b4b"
+  "groesse": 12874438,
+  "sha256": "f4f2e48b91036fb1a2b1178267b0971192453fda5e2799b7ce18eb41bb0a2eba"
  },
  "programm": {
-  "nummer": 2,
+  "nummer": 3,
   "url": "Aschenmark-Setup.exe",
-  "groesse": 103907260,
-  "sha256": "de61b686652d56b1b62d69ebd89a718b7b06d9cea9e5c717257975a8ef04a696"
+  "groesse": 103807510,
+  "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
   "version": "1.6.1",
@@ -57,5 +57,5 @@
   "groesse": 13006561,
   "sha256": "9af43db5cdbc203558e87b256a9d01276be68b04434629b2a7a39f845e98f874"
  },
- "unterschrift": "l/O2yUq5rmhCsHYnLminmCW4jv/7wIvX6ybHR09kkuT5Y4pPF6sVQjxDEd6tSasM7qxBJHYSJv7hl+6Lf/nYBw=="
+ "unterschrift": "mm0D0ma2VRv7qSjs4Bn7rhbiZ1JkaWRr/CZIAIC0AcXuX0poZTxWowTuB5YOSbxF0L0LIyhwRJZ6LEaBR+jmDQ=="
 }
