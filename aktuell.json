@@ -1,7 +1,18 @@
 {
- "version": "1.6.1",
- "nummer": 10601,
+ "version": "1.6.2",
+ "nummer": 10602,
  "neu": [
+  {
+   "version": "1.6.2",
+   "datum": "30.12.2026",
+   "punkte": [
+    "Aschlinge kommen in ganz ungleichen Abständen und Gruppen, auch die Spalte öffnet sich in jeder Partie zu einer anderen Zeit",
+    "Leicht und Normal: Aschenbrut und Gegner greifen nicht mehr gleichzeitig an",
+    "Leicht und Normal: Geht ein Turm verloren, bleiben Minen und Häuser vier bis fünf Minuten stehen. So kannst du den Turm zurückholen",
+    "Leicht und Normal: Die Asche breitet sich langsamer und weniger weit aus",
+    "Normal: Gegner greifen später und seltener an"
+   ]
+  },
   {
    "version": "1.6.1",
    "datum": "30.12.2026",
@@ -40,9 +51,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.6.1.pak",
-  "groesse": 12874438,
-  "sha256": "f4f2e48b91036fb1a2b1178267b0971192453fda5e2799b7ce18eb41bb0a2eba"
+  "url": "spiel-1.6.2.pak",
+  "groesse": 12875999,
+  "sha256": "b87cecfb8f69c95107489b2c8f1e0dd2541e64f02a7a173402c284f4a3c83098"
  },
  "programm": {
   "nummer": 3,
@@ -51,11 +62,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.6.1",
-  "nummer": 10601,
+  "version": "1.6.2",
+  "nummer": 10602,
   "url": "Aschenmark.apk",
-  "groesse": 13006561,
-  "sha256": "9af43db5cdbc203558e87b256a9d01276be68b04434629b2a7a39f845e98f874"
+  "groesse": 13007321,
+  "sha256": "180c91d16175698027ca85ad8d622ac5351b39822ae378af95273393fb1db36a"
  },
- "unterschrift": "mm0D0ma2VRv7qSjs4Bn7rhbiZ1JkaWRr/CZIAIC0AcXuX0poZTxWowTuB5YOSbxF0L0LIyhwRJZ6LEaBR+jmDQ=="
+ "unterschrift": "nVoNzrTKAM5phigAjZNqsfWb2SRKqtkcIihOtOJ0GsRXhbWXUti8eFORKRhJe5II9Sz2tpcfZGW7xCxMiLSBDg=="
 }
