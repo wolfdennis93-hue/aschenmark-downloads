@@ -1,7 +1,18 @@
 {
- "version": "1.6.3",
- "nummer": 10603,
+ "version": "1.7.0",
+ "nummer": 10700,
  "neu": [
+  {
+   "version": "1.7.0",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Die Aschenbrut ist jetzt ein eigenes Volk mit Startlager, Stadt und Heer. Sie muss dich erst entdecken und greift dann an wie jeder andere Gegner",
+    "Vier neue Gebäude: Aschentempel, Glutgrube, Knochenschmiede und Aschenturm. Dazu neue Krieger: Schlacker und Glutwerfer",
+    "Sie lebt von Asche statt von Holz und Brot. Eroberst du einen Aschenturm, zerfallen ihre Gebäude dort, und Gärtner heilen das Land schneller. Fällt der Tempel, ist sie besiegt",
+    "Neuer Schalter beim Start: Aschenbrut an oder aus",
+    "Erdspalte, Siegel und plötzliche Raubzüge gibt es in neuen Spielen nicht mehr. Alte Spielstände laufen wie bisher weiter"
+   ]
+  },
   {
    "version": "1.6.3",
    "datum": "30.12.2026",
@@ -60,9 +71,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.6.3.pak",
-  "groesse": 12877310,
-  "sha256": "b758fa01f301458920ab3fd62703767a3ff454d19600e275b28a6c987d1bb63b"
+  "url": "spiel-1.7.0.pak",
+  "groesse": 13128195,
+  "sha256": "774c41ced0345a6ba2df68d6dc66c8d4e7dea6bb139fecc85074355bc6bdac56"
  },
  "programm": {
   "nummer": 3,
@@ -71,11 +82,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.6.3",
-  "nummer": 10603,
+  "version": "1.7.0",
+  "nummer": 10700,
   "url": "Aschenmark.apk",
-  "groesse": 13008269,
-  "sha256": "3379eb260fd215db423389d09ac463fd8dbf60a015b124286325c17e220cf28f"
+  "groesse": 13250193,
+  "sha256": "5a2b88ad13c1593ea0c0b45dc90194ecbf26acc268229746e39700b14a12d65b"
  },
- "unterschrift": "zatd+w7zJuCUa5x9WfXWJnyLtzSIlfIqx3vWbxY4VHIQJ1UUm/klGdzV40e147lgOPZGM8v80j5j9O6IBDvpCA=="
+ "unterschrift": "iGLaz/rV81LSwYUVLqaPpoWKb4IDsJRXWQp04vLplrJJcqPtDUDLCCAuen6QzV0BerWu8Hlr9LyXB+N3PYExAw=="
 }
