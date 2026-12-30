@@ -1,0 +1,37 @@
+{
+ "version": "1.4.0",
+ "nummer": 10400,
+ "neu": [
+  {
+   "version": "1.4.0",
+   "datum": "30.12.2026",
+   "punkte": [
+    "Neue Oberfläche im Papierstil für PC und Handy",
+    "Gegner müssen deine Siedlung erst mit Spähern entdecken",
+    "Jedes Volk hat eine eigene Stärke",
+    "Flüssigere Kämpfe und neue Rüstungen",
+    "Bogenschützen schießen von Türmen und Burgen weiter",
+    "Ziele, Händler und Vorhaben",
+    "Der Balken oben zählt alle abholbereiten Waren"
+   ]
+  }
+ ],
+ "paket": {
+  "url": "spiel-1.4.0.pak",
+  "groesse": 12781144,
+  "sha256": "7fed6c226fd1b672a7b7ac93fe6491e9d9b83c181988421c953e2e3984647375"
+ },
+ "programm": {
+  "nummer": 1,
+  "url": "Aschenmark-Setup.exe",
+  "groesse": 103829989,
+  "sha256": "62e880166746fb1140fe749f792b56e97e78e7b3fa1ad32e98772043e448adad"
+ },
+ "android": {
+  "version": "1.4.0",
+  "nummer": 10400,
+  "url": "Aschenmark.apk",
+  "groesse": 12967208,
+  "sha256": "d14035544d8a9b9ab821162b08f1af8bd8e76a42511a678151dde76e01538aab"
+ }
+}
