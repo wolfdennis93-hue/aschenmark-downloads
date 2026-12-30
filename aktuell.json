@@ -1,7 +1,23 @@
 {
- "version": "1.4.0",
- "nummer": 10400,
+ "version": "1.6.0",
+ "nummer": 10600,
  "neu": [
+  {
+   "version": "1.6.0",
+   "datum": "30.12.2026",
+   "punkte": [
+    "Neue Bauleiste mit Bildern, Ziele führen dich zum richtigen Gebäude",
+    "Betriebe zeigen, woher fehlende Ware kommt",
+    "Abreißen lässt sich kurz zurücknehmen, Pausetaste, automatische Sicherungen",
+    "Zahl der Träger einstellbar: Bewohner bleiben frei für die Kaserne",
+    "Soldaten jagen Aschlinge von selbst, der Geologe sucht viel weiter",
+    "Fairere Gegner und verschiedene Kartenarten",
+    "Häuser stürzen mit Staub und Trümmern ein, belagerte Bauten rauchen",
+    "Neue Lieder für jedes Volk, die Musik wechselt seltener",
+    "Weniger Rechenlast und ein Sparmodus für den Akku",
+    "Sicherere Aktualisierung im Launcher"
+   ]
+  },
   {
    "version": "1.4.0",
    "datum": "30.12.2026",
@@ -17,21 +33,22 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.4.0.pak",
-  "groesse": 12781144,
-  "sha256": "7fed6c226fd1b672a7b7ac93fe6491e9d9b83c181988421c953e2e3984647375"
+  "url": "spiel-1.6.0.pak",
+  "groesse": 12874371,
+  "sha256": "fc40facb4489167cdda936a66e9e24c791dd2010cbec3613c6941d283cb03d65"
  },
  "programm": {
-  "nummer": 1,
+  "nummer": 2,
   "url": "Aschenmark-Setup.exe",
-  "groesse": 103829989,
-  "sha256": "62e880166746fb1140fe749f792b56e97e78e7b3fa1ad32e98772043e448adad"
+  "groesse": 103907260,
+  "sha256": "de61b686652d56b1b62d69ebd89a718b7b06d9cea9e5c717257975a8ef04a696"
  },
  "android": {
-  "version": "1.4.0",
-  "nummer": 10400,
+  "version": "1.6.0",
+  "nummer": 10600,
   "url": "Aschenmark.apk",
-  "groesse": 12967208,
-  "sha256": "d14035544d8a9b9ab821162b08f1af8bd8e76a42511a678151dde76e01538aab"
- }
+  "groesse": 13067425,
+  "sha256": "1a8f940c55dcc795e0095b0faea4aefb6e8406032b8b5c4710b99c2002c4c14f"
+ },
+ "unterschrift": "DALxX9KYmU0t0HbgoGFDDP+ZPEA8aXSK0kmh3Q1mUqAsx6df+WIhRxngxkD/m/sC7FARiGiMrDGvMbcjlza/AA=="
 }
