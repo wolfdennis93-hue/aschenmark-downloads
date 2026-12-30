@@ -1,7 +1,16 @@
 {
- "version": "1.6.2",
- "nummer": 10602,
+ "version": "1.6.3",
+ "nummer": 10603,
  "neu": [
+  {
+   "version": "1.6.3",
+   "datum": "30.12.2026",
+   "punkte": [
+    "Fällt ein Turm, gehören alle Gebäude und Waren auf seinem Land sofort dem Eroberer. Das gilt für dich genauso wie für die Gegner",
+    "Die Arbeiter und Träger laufen zurück in ihr eigenes Gebiet",
+    "Leicht und Normal: Nach einem Turmverlust hast du rund zehn Minuten Zeit für den Gegenangriff, bevor derselbe Gegner wieder angreift"
+   ]
+  },
   {
    "version": "1.6.2",
    "datum": "30.12.2026",
@@ -51,9 +60,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.6.2.pak",
-  "groesse": 12875999,
-  "sha256": "b87cecfb8f69c95107489b2c8f1e0dd2541e64f02a7a173402c284f4a3c83098"
+  "url": "spiel-1.6.3.pak",
+  "groesse": 12877310,
+  "sha256": "b758fa01f301458920ab3fd62703767a3ff454d19600e275b28a6c987d1bb63b"
  },
  "programm": {
   "nummer": 3,
@@ -62,11 +71,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.6.2",
-  "nummer": 10602,
+  "version": "1.6.3",
+  "nummer": 10603,
   "url": "Aschenmark.apk",
-  "groesse": 13007321,
-  "sha256": "180c91d16175698027ca85ad8d622ac5351b39822ae378af95273393fb1db36a"
+  "groesse": 13008269,
+  "sha256": "3379eb260fd215db423389d09ac463fd8dbf60a015b124286325c17e220cf28f"
  },
- "unterschrift": "nVoNzrTKAM5phigAjZNqsfWb2SRKqtkcIihOtOJ0GsRXhbWXUti8eFORKRhJe5II9Sz2tpcfZGW7xCxMiLSBDg=="
+ "unterschrift": "zatd+w7zJuCUa5x9WfXWJnyLtzSIlfIqx3vWbxY4VHIQJ1UUm/klGdzV40e147lgOPZGM8v80j5j9O6IBDvpCA=="
 }
