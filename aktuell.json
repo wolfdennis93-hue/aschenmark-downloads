@@ -1,7 +1,14 @@
 {
- "version": "1.6.0",
- "nummer": 10600,
+ "version": "1.6.1",
+ "nummer": 10601,
  "neu": [
+  {
+   "version": "1.6.1",
+   "datum": "30.12.2026",
+   "punkte": [
+    "Neues App-Symbol für Android"
+   ]
+  },
   {
    "version": "1.6.0",
    "datum": "30.12.2026",
@@ -33,9 +40,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.6.0.pak",
-  "groesse": 12874371,
-  "sha256": "fc40facb4489167cdda936a66e9e24c791dd2010cbec3613c6941d283cb03d65"
+  "url": "spiel-1.6.1.pak",
+  "groesse": 12874423,
+  "sha256": "25671e8989598994531757bfe68e7ac8a297e6b1e9fdf83cddabf86218a11b4b"
  },
  "programm": {
   "nummer": 2,
@@ -44,11 +51,11 @@
   "sha256": "de61b686652d56b1b62d69ebd89a718b7b06d9cea9e5c717257975a8ef04a696"
  },
  "android": {
-  "version": "1.6.0",
-  "nummer": 10600,
+  "version": "1.6.1",
+  "nummer": 10601,
   "url": "Aschenmark.apk",
-  "groesse": 13067425,
-  "sha256": "1a8f940c55dcc795e0095b0faea4aefb6e8406032b8b5c4710b99c2002c4c14f"
+  "groesse": 13006561,
+  "sha256": "9af43db5cdbc203558e87b256a9d01276be68b04434629b2a7a39f845e98f874"
  },
- "unterschrift": "DALxX9KYmU0t0HbgoGFDDP+ZPEA8aXSK0kmh3Q1mUqAsx6df+WIhRxngxkD/m/sC7FARiGiMrDGvMbcjlza/AA=="
+ "unterschrift": "l/O2yUq5rmhCsHYnLminmCW4jv/7wIvX6ybHR09kkuT5Y4pPF6sVQjxDEd6tSasM7qxBJHYSJv7hl+6Lf/nYBw=="
 }
