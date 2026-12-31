@@ -1,7 +1,17 @@
 {
- "version": "1.9.1",
- "nummer": 10901,
+ "version": "1.10.0",
+ "nummer": 11000,
  "neu": [
+  {
+   "version": "1.10.0",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Die Oberfläche ist neu aufgeteilt und verdeckt weniger von der Karte, vor allem bei offener Bauleiste",
+    "Handy hochkant: Karte, Waren und Knöpfe liegen jetzt unten zusammen. Mit dem kleinen Pfeil klappst du sie ein",
+    "PC und Handy quer: Alles sitzt in einer festen Leiste links",
+    "Am Gebäudebild steht, wie viele du davon schon hast"
+   ]
+  },
   {
    "version": "1.9.1",
    "datum": "31.12.2026",
@@ -158,9 +168,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.9.1.pak",
-  "groesse": 20143847,
-  "sha256": "40602219cee63dc7c91a07b36f98c520b6db123f2b2c6536bb80b1cb51533997"
+  "url": "spiel-1.10.0.pak",
+  "groesse": 20175808,
+  "sha256": "b835f2c39e859f87b974cc27a113bf8498a81f0e4ca8a98590a8ac1d0fa044bf"
  },
  "programm": {
   "nummer": 4,
@@ -169,11 +179,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.9.1",
-  "nummer": 10901,
+  "version": "1.10.0",
+  "nummer": 11000,
   "url": "Aschenmark.apk",
-  "groesse": 20165918,
-  "sha256": "07b2978d4ef0e2f51ae1705022950f01900a7cccc51172729d5f9872d37ba438"
+  "groesse": 20196726,
+  "sha256": "fb77a41f89d4b1eeb3cc40e69d594359970b93c307da11e95a2f60a83315a810"
  },
- "unterschrift": "/k3AyXC80YphEUP5UjMglidOzYFkFSntQ1NF4nIIPR7v21z9ZaGrWY3vJWxATgI51Jr0/1KZO3eQ/sPe4uh1Bw=="
+ "unterschrift": "daNqxYK5x6wpp2mI783WBLjjLOk5duQTqTaYXHzvMTjprREtO+tR5C3yuFEQOUkKWa0FwfVl1bDnOVg01QjiBw=="
 }
