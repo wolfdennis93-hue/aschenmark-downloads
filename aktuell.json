@@ -1,7 +1,18 @@
 {
- "version": "1.11.0",
- "nummer": 11100,
+ "version": "1.11.1",
+ "nummer": 11101,
  "neu": [
+  {
+   "version": "1.11.1",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Neu im Menü: Partie beenden. Entweder gespeichert zum Startbild oder ganz aufgeben",
+    "Ein Tipp auf die Übersichtskarte vergrößert sie kurz, ein Tipp in die große Karte bringt dich dorthin",
+    "Soldaten auf Halten greifen auf Befehl an. Nach Patrouille, Angriff oder Überfahrt läuft niemand mehr an seinen alten Platz zurück",
+    "Kundschafter, Soldaten und Bewohner sitzen zwischen Häusern nicht mehr fest und laufen nicht mehr durch Häuser",
+    "Wer mitten im Kampf speichert, findet nach dem Laden Angriffe und Turmwachen unverändert vor"
+   ]
+  },
   {
    "version": "1.11.0",
    "datum": "31.12.2026",
@@ -188,9 +199,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.11.0.pak",
-  "groesse": 20181077,
-  "sha256": "4e828c9fced47c84ef07e5187ed4d4ecd76b49cbb8c213d261957f4122e60e9a"
+  "url": "spiel-1.11.1.pak",
+  "groesse": 20182414,
+  "sha256": "a2eee72451f85af357c28197cfcabc3ec0aebb47b6c1e0fa273d3370e0852f81"
  },
  "programm": {
   "nummer": 4,
@@ -199,11 +210,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.11.0",
-  "nummer": 11100,
+  "version": "1.11.1",
+  "nummer": 11101,
   "url": "Aschenmark.apk",
-  "groesse": 20204566,
-  "sha256": "ad84344b2174642c415c32c644c938b52ff95fc704fc6b716b8bb7a5f3090a74"
+  "groesse": 20206678,
+  "sha256": "0880b514bb119eaeabf1ccc5cc7a08fbe282bb41848694d5b229ecfa72a03e9d"
  },
- "unterschrift": "M2vV9cIjEzqtbkUEWFr1CMv8nBqjU2phoVyTvIZ+HwOtQHlAa+R08zJzeQPgr6nGmQQolsfl3y2N2PqjwcO9Dg=="
+ "unterschrift": "CsDAtt5zT+E6hTvm22YDZ6fIJ4hbtSqxRHAXqNHPsdJdW21R2zCEpwh3Sm+i+TemxmguSKtCVglZj91qiH3gCg=="
 }
