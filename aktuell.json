@@ -1,7 +1,16 @@
 {
- "version": "1.7.3",
- "nummer": 10703,
+ "version": "1.7.4",
+ "nummer": 10704,
  "neu": [
+  {
+   "version": "1.7.4",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Neuer Helm-Knopf unten rechts: antippen, dann das Ziel auf der Karte antippen, und alle freien Soldaten laufen dorthin. Gegner werden angegriffen, eigene Türme besetzt",
+    "Die Zahl am Helm zeigt, wie viele Soldaten gerade frei sind",
+    "Der Waffenschmied steht jetzt in der Bauleiste unter „Metall“"
+   ]
+  },
   {
    "version": "1.7.3",
    "datum": "31.12.2026",
@@ -103,9 +112,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.3.pak",
-  "groesse": 13129933,
-  "sha256": "17bb082a75e26ceae262c594ba7e2aef7be4e9e6866d9f99c0bb67a2dbf688e1"
+  "url": "spiel-1.7.4.pak",
+  "groesse": 13132557,
+  "sha256": "7c4727dfb62a28c3db1d6188c177fbb98500a2702eff86f9e6d373902bf4300b"
  },
  "programm": {
   "nummer": 3,
@@ -114,11 +123,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.7.3",
-  "nummer": 10703,
+  "version": "1.7.4",
+  "nummer": 10704,
   "url": "Aschenmark.apk",
-  "groesse": 13253049,
-  "sha256": "137f534a1c61e25240011b97fc5bc521309f89afda35162e8db4dcb3d9dc3e3f"
+  "groesse": 13259653,
+  "sha256": "64a14f2c92362a5d4852e0d8d4f64877e3b9537694a6e0fa72f13e10a682f44f"
  },
- "unterschrift": "7RdW8efnh9jdkKLCTBjhqdQnYmFXzjCeyLDTQsq5AZtClh9bhRjjQstVgiT9WZ8GfldUKFaDqFCj10+ys644Ag=="
+ "unterschrift": "Sy8fThFzJH8OrC7pbAI7fMWQN3iqdpReN2j5h0NnxpWVFE0ohZa9GjL5esZhZp1tV0jJMtFueGDBf5kPGZwxAg=="
 }
