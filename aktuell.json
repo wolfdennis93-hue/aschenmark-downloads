@@ -1,7 +1,17 @@
 {
- "version": "1.7.1",
- "nummer": 10701,
+ "version": "1.7.2",
+ "nummer": 10702,
  "neu": [
+  {
+   "version": "1.7.2",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Neue Auswahl beim Start: Kartengröße Klein, Mittel oder Groß",
+    "Die Landschaft ist jetzt jedes Mal zufällig: Mark, Bergland, Waldland oder Seenland. Kartenart und Kartennummer musst du nicht mehr wählen",
+    "Große Karten haben zusätzliche Berge, Seen und Felsen im Hinterland",
+    "Alte Spielstände laufen unverändert weiter"
+   ]
+  },
   {
    "version": "1.7.1",
    "datum": "31.12.2026",
@@ -84,9 +94,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.1.pak",
-  "groesse": 13129205,
-  "sha256": "0335fb96a9dfc24abcf359a610c04fba6ebd9cffeb0a02b2211ea921ddd2dd3c"
+  "url": "spiel-1.7.2.pak",
+  "groesse": 13129535,
+  "sha256": "4c06f8aee3aa3d79862ce0ea24c0636d878666c5470b3268599576ef84f7b9db"
  },
  "programm": {
   "nummer": 3,
@@ -95,11 +105,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.7.1",
-  "nummer": 10701,
+  "version": "1.7.2",
+  "nummer": 10702,
   "url": "Aschenmark.apk",
-  "groesse": 13252081,
-  "sha256": "000b521e0fa7828874d696a0d209d357f3433fa36157c99eb1df858b94138df9"
+  "groesse": 13252441,
+  "sha256": "f6ab27be8069dc978b3e05e7acfd75d226ea0f96841c360d4a2f9fcba37fc05d"
  },
- "unterschrift": "FXR4d+kcXmOJ6B2+giobk/TDfJjWgr5MYMbRcwYSz9DLKKXQNP2ojFNeuO9zziFtvMrQwdLYn9yFleGY00OQBQ=="
+ "unterschrift": "M7SQAm0Edb4IZV8cDxNqzKEQc8E74byEmEO60auMrJONtNvLpAbR3c6mBVFdS8nqE8uiXaVNOlKwlSufalPOCQ=="
 }
