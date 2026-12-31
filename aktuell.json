@@ -1,7 +1,20 @@
 {
- "version": "1.7.0",
- "nummer": 10700,
+ "version": "1.7.1",
+ "nummer": 10701,
  "neu": [
+  {
+   "version": "1.7.1",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Schwer ist fairer: Die Aschenbrut greift später an, muss Verluste erst ersetzen und stürmt nicht mehr ununterbrochen. Hat dich ein Gegner angegriffen, halten die anderen kurz still",
+    "Normal: Die Aschenbrut zieht frühestens nach 35 Minuten los. Leicht: Sie kann spät einen kleinen Trupp schicken",
+    "Das Heer der Aschenbrut lebt von ihrer Asche. Nimmst du ihr Land, wächst es kaum noch nach",
+    "Asche auf befreitem Land heilt langsamer von selbst, Gärtner lohnen sich dadurch",
+    "Gärtner laufen nicht mehr in das Land der Aschenbrut. Das Spiel sagt dir, dass du erst den Aschenturm erobern musst",
+    "Schlacker und Glutwerfer haben eigene Namen und Kampfgeräusche, und Angriffe der Brut haben ihre eigene Musik",
+    "Behoben: halbfertige Aschentürme blieben nach der Eroberung als Baustelle stehen, und ein seltener Absturz im Kampf um einen Turm"
+   ]
+  },
   {
    "version": "1.7.0",
    "datum": "31.12.2026",
@@ -71,9 +84,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.0.pak",
-  "groesse": 13128195,
-  "sha256": "774c41ced0345a6ba2df68d6dc66c8d4e7dea6bb139fecc85074355bc6bdac56"
+  "url": "spiel-1.7.1.pak",
+  "groesse": 13129205,
+  "sha256": "0335fb96a9dfc24abcf359a610c04fba6ebd9cffeb0a02b2211ea921ddd2dd3c"
  },
  "programm": {
   "nummer": 3,
@@ -82,11 +95,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.7.0",
-  "nummer": 10700,
+  "version": "1.7.1",
+  "nummer": 10701,
   "url": "Aschenmark.apk",
-  "groesse": 13250193,
-  "sha256": "5a2b88ad13c1593ea0c0b45dc90194ecbf26acc268229746e39700b14a12d65b"
+  "groesse": 13252081,
+  "sha256": "000b521e0fa7828874d696a0d209d357f3433fa36157c99eb1df858b94138df9"
  },
- "unterschrift": "iGLaz/rV81LSwYUVLqaPpoWKb4IDsJRXWQp04vLplrJJcqPtDUDLCCAuen6QzV0BerWu8Hlr9LyXB+N3PYExAw=="
+ "unterschrift": "FXR4d+kcXmOJ6B2+giobk/TDfJjWgr5MYMbRcwYSz9DLKKXQNP2ojFNeuO9zziFtvMrQwdLYn9yFleGY00OQBQ=="
 }
