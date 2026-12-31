@@ -1,7 +1,16 @@
 {
- "version": "1.7.2",
- "nummer": 10702,
+ "version": "1.7.3",
+ "nummer": 10703,
  "neu": [
+  {
+   "version": "1.7.3",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Handy hoch: oben ist deutlich weniger verdeckt. Karte, Jahr, Knöpfe und Ziel teilen sich jetzt ein schmales Band",
+    "Ton, Spielstände und Hilfe liegen am Handy hinter dem neuen Knopf mit den drei Strichen",
+    "Du kannst viel weiter herauszoomen, am Handy und am PC"
+   ]
+  },
   {
    "version": "1.7.2",
    "datum": "31.12.2026",
@@ -94,9 +103,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.2.pak",
-  "groesse": 13129516,
-  "sha256": "fb283e5ac9ab8e3572bb406b2ed2abcde2d5a008b23139f949c57b5fa650dd0f"
+  "url": "spiel-1.7.3.pak",
+  "groesse": 13129933,
+  "sha256": "17bb082a75e26ceae262c594ba7e2aef7be4e9e6866d9f99c0bb67a2dbf688e1"
  },
  "programm": {
   "nummer": 3,
@@ -105,11 +114,11 @@
   "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
  },
  "android": {
-  "version": "1.7.2",
-  "nummer": 10702,
+  "version": "1.7.3",
+  "nummer": 10703,
   "url": "Aschenmark.apk",
-  "groesse": 13252433,
-  "sha256": "108cd5aea57db1171d5f9727b19773473b8026334144034fc3367433d084875c"
+  "groesse": 13253049,
+  "sha256": "137f534a1c61e25240011b97fc5bc521309f89afda35162e8db4dcb3d9dc3e3f"
  },
- "unterschrift": "ATBmJEILhxZR4lCruXlBw709eiJHh9dLkqE2UWZmCtoYRzx/v1Ue3K0BgyvnMTlVKlB2G6U7wGyaInpO+wOLCw=="
+ "unterschrift": "7RdW8efnh9jdkKLCTBjhqdQnYmFXzjCeyLDTQsq5AZtClh9bhRjjQstVgiT9WZ8GfldUKFaDqFCj10+ys644Ag=="
 }
