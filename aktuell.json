@@ -1,7 +1,18 @@
 {
- "version": "1.11.1",
- "nummer": 11101,
+ "version": "1.11.2",
+ "nummer": 11102,
  "neu": [
+  {
+   "version": "1.11.2",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Ein Tipp auf ein Gebäude trifft jetzt das Gebäude und nicht mehr den Bewohner, der dahinter steht",
+    "Der Kundschafter ist jetzt die Turmbesatzung selbst und kostet keinen weiteren Bewohner. Solange er unterwegs ist, steht der Turm leer",
+    "Von weitem flackern die Gebäude nicht mehr. Gestreifte Dächer, Becken und Kanäle bleiben auch dort sichtbar",
+    "Turmwachen stehen still an ihrem Platz, statt sich im Kreis zu drehen",
+    "Das Spiel lädt schneller und ruckelt in großen Partien seltener"
+   ]
+  },
   {
    "version": "1.11.1",
    "datum": "31.12.2026",
@@ -199,9 +210,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.11.1.pak",
-  "groesse": 20182414,
-  "sha256": "a2eee72451f85af357c28197cfcabc3ec0aebb47b6c1e0fa273d3370e0852f81"
+  "url": "spiel-1.11.2.pak",
+  "groesse": 20186483,
+  "sha256": "891f929da78edaa145d397fdac1ff5bbc070e009bafeaf07ff4f9e0e1d1d0b07"
  },
  "programm": {
   "nummer": 4,
@@ -210,11 +221,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.11.1",
-  "nummer": 11101,
+  "version": "1.11.2",
+  "nummer": 11102,
   "url": "Aschenmark.apk",
-  "groesse": 20206678,
-  "sha256": "0880b514bb119eaeabf1ccc5cc7a08fbe282bb41848694d5b229ecfa72a03e9d"
+  "groesse": 20209938,
+  "sha256": "c5c056da5d9d0087e7a538d7cbf4d1dbd85dca0307683248972336af0f52d78d"
  },
- "unterschrift": "CsDAtt5zT+E6hTvm22YDZ6fIJ4hbtSqxRHAXqNHPsdJdW21R2zCEpwh3Sm+i+TemxmguSKtCVglZj91qiH3gCg=="
+ "unterschrift": "kzhG9+8Gx7fRB1KSr8MPVpIyohWreIsW3QPfgfjwHakttRWhcTErcjNNzTO8Q98w3t8Ac2uABvtN5JmGsYGkDA=="
 }
