@@ -1,7 +1,17 @@
 {
- "version": "1.10.0",
- "nummer": 11000,
+ "version": "1.10.1",
+ "nummer": 11001,
  "neu": [
+  {
+   "version": "1.10.1",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Soldaten und Bewohner gehen jetzt durch die Gassen zwischen den Häusern, statt um die ganze Stadt herum zu laufen",
+    "Bewohner des Gegners laufen nicht mehr in Scharen durch dein Land",
+    "Wer gerade nichts zu tun hat, bleibt auf eigenem Land",
+    "Flackernde Flächen an Gebäuden behoben, vor allem am Wasserlauf der ägyptischen Säge"
+   ]
+  },
   {
    "version": "1.10.0",
    "datum": "31.12.2026",
@@ -168,9 +178,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.10.0.pak",
-  "groesse": 20175808,
-  "sha256": "b835f2c39e859f87b974cc27a113bf8498a81f0e4ca8a98590a8ac1d0fa044bf"
+  "url": "spiel-1.10.1.pak",
+  "groesse": 20180028,
+  "sha256": "63942d1a3c621d55386fd40c918bffe02ba0d77d5a12a19a2ce743b691108490"
  },
  "programm": {
   "nummer": 4,
@@ -179,11 +189,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.10.0",
-  "nummer": 11000,
+  "version": "1.10.1",
+  "nummer": 11001,
   "url": "Aschenmark.apk",
-  "groesse": 20196726,
-  "sha256": "fb77a41f89d4b1eeb3cc40e69d594359970b93c307da11e95a2f60a83315a810"
+  "groesse": 20201890,
+  "sha256": "8886aa476f9a282cdf9817ca1f1033e2cd93a8a6f4f0c3c86f8fdbba1a8b1233"
  },
- "unterschrift": "daNqxYK5x6wpp2mI783WBLjjLOk5duQTqTaYXHzvMTjprREtO+tR5C3yuFEQOUkKWa0FwfVl1bDnOVg01QjiBw=="
+ "unterschrift": "A3mJADge3654omwOS+Um1qV7909cI6F3ZnNtES+jn3vSXKwxp2ukFF8EIAKyt7B5sPM30svjsrcJeSL02YCBDw=="
 }
