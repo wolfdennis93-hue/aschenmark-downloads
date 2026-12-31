@@ -1,7 +1,14 @@
 {
- "version": "1.7.4",
- "nummer": 10704,
+ "version": "1.7.5",
+ "nummer": 10705,
  "neu": [
+  {
+   "version": "1.7.5",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Aschenmark heißt jetzt „Holmara – Völker der Inseln“. Deine Spielstände bleiben erhalten"
+   ]
+  },
   {
    "version": "1.7.4",
    "datum": "31.12.2026",
@@ -112,22 +119,22 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.4.pak",
-  "groesse": 13132557,
-  "sha256": "7c4727dfb62a28c3db1d6188c177fbb98500a2702eff86f9e6d373902bf4300b"
+  "url": "spiel-1.7.5.pak",
+  "groesse": 13132637,
+  "sha256": "1db8049287f7f6bd939e4ac7300f8c51a64594fba4179149c3350b4ca4c6375b"
  },
  "programm": {
-  "nummer": 3,
+  "nummer": 4,
   "url": "Aschenmark-Setup.exe",
-  "groesse": 103807510,
-  "sha256": "65f4228897794dbfb535013d548222ff6b07d4a9cacc58a2a88101b709e5972c"
+  "groesse": 103954430,
+  "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.7.4",
-  "nummer": 10704,
+  "version": "1.7.5",
+  "nummer": 10705,
   "url": "Aschenmark.apk",
-  "groesse": 13259653,
-  "sha256": "64a14f2c92362a5d4852e0d8d4f64877e3b9537694a6e0fa72f13e10a682f44f"
+  "groesse": 13259805,
+  "sha256": "b9d2ce7c898b32675642c9a238da76e7b494c959e18168eb5a90bfe5be592914"
  },
- "unterschrift": "Sy8fThFzJH8OrC7pbAI7fMWQN3iqdpReN2j5h0NnxpWVFE0ohZa9GjL5esZhZp1tV0jJMtFueGDBf5kPGZwxAg=="
+ "unterschrift": "DjwNWGhE9jNLFw6gKhT2ABypatt2k4VOiVGOZ61rTpJC2L7HxrKjAk88P+EWI0w76zVrqoJK5gGbOFUynWK7AA=="
 }
