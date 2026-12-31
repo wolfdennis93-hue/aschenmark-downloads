@@ -1,7 +1,17 @@
 {
- "version": "1.8.1",
- "nummer": 10801,
+ "version": "1.9.0",
+ "nummer": 10900,
  "neu": [
+  {
+   "version": "1.9.0",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Jedes Volk hat jetzt eigene Türme, Burgen, Lagerhallen und Kasernen: römisches Kastell, Palisadenring der Wikinger, Stufenpyramide der Maya, trojanische Burg mit Holzpferd, ägyptische Festung mit Obelisk",
+    "Die Bewohner tragen die Kleidung ihres Volkes",
+    "Wohnhäuser gibt es in zwei bis drei Ausführungen, damit deine Stadt abwechslungsreicher aussieht",
+    "Maya und Trojaner haben viele neue Werkstätten"
+   ]
+  },
   {
    "version": "1.8.1",
    "datum": "31.12.2026",
@@ -138,9 +148,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.8.1.pak",
-  "groesse": 15956847,
-  "sha256": "f4b0a9bcf1498d5e6f420be68820f58b71ef7690f34695369383f2d4ed34192c"
+  "url": "spiel-1.9.0.pak",
+  "groesse": 20143340,
+  "sha256": "cdb9257a91f7e73da9374fbc923e629d509f1c907218f57b4b6fdbcc8382e0ab"
  },
  "programm": {
   "nummer": 4,
@@ -149,11 +159,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.8.1",
-  "nummer": 10801,
+  "version": "1.9.0",
+  "nummer": 10900,
   "url": "Aschenmark.apk",
-  "groesse": 16040987,
-  "sha256": "0142dab2cf0c8bc668343d053ed2d684cf013294081b3a8abfa0faba4f7a4451"
+  "groesse": 20165062,
+  "sha256": "07651f7b1f3d5c193a69558e643ef14f4e09233900c7834e8bb96599984e4f77"
  },
- "unterschrift": "OypkDCt83wo7yYDoD5MxTPyOGdtonwGlkVOPZ4u9LOdJA+68RwzPZux0mENtL+bpvWh32QDs7rCqB4xfz4m/DQ=="
+ "unterschrift": "zVMoW5w42HzclRbyoo1HjKaJu0Dt5rD9BrDba3n1HNk4RGBUwYI0oEGcWezz+8vrec2NTUD/Lu7m8Dsa2jV1Cg=="
 }
