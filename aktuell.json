@@ -1,7 +1,15 @@
 {
- "version": "1.8.0",
- "nummer": 10800,
+ "version": "1.8.1",
+ "nummer": 10801,
  "neu": [
+  {
+   "version": "1.8.1",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Aus „Zunftschilder“ wird „Symbole über Gebäuden“. Sie sind jetzt deutlich kleiner und ab Werk ausgeschaltet. Einschalten kannst du sie in der Hilfe unter „Darstellung“",
+    "Fehlt einem Betrieb Ware, warnt weiterhin ein kleines Zeichen über dem Gebäude, auch wenn die Symbole aus sind"
+   ]
+  },
   {
    "version": "1.8.0",
    "datum": "31.12.2026",
@@ -130,9 +138,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.8.0.pak",
-  "groesse": 15956618,
-  "sha256": "baa8f5c672e9f0a5f601e8c3e723f4c51aa8a4b25c2c0beb17bc7ffa46bf56d3"
+  "url": "spiel-1.8.1.pak",
+  "groesse": 15956847,
+  "sha256": "f4b0a9bcf1498d5e6f420be68820f58b71ef7690f34695369383f2d4ed34192c"
  },
  "programm": {
   "nummer": 4,
@@ -141,11 +149,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.8.0",
-  "nummer": 10800,
+  "version": "1.8.1",
+  "nummer": 10801,
   "url": "Aschenmark.apk",
-  "groesse": 16040771,
-  "sha256": "57dab1602cccf7033b0e3b520899cc3ce43f3596999f01ca839976d72f3b0ac2"
+  "groesse": 16040987,
+  "sha256": "0142dab2cf0c8bc668343d053ed2d684cf013294081b3a8abfa0faba4f7a4451"
  },
- "unterschrift": "NLRNRtNQOD1ooWF1XJohEKZ4eDF1TIchLaFAT6LTx+PcKQScJMDNckxCRriUYB5Cey1c7teUt6Ywbsggx9csDQ=="
+ "unterschrift": "OypkDCt83wo7yYDoD5MxTPyOGdtonwGlkVOPZ4u9LOdJA+68RwzPZux0mENtL+bpvWh32QDs7rCqB4xfz4m/DQ=="
 }
