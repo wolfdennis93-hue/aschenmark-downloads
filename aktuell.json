@@ -1,7 +1,18 @@
 {
- "version": "1.7.5",
- "nummer": 10705,
+ "version": "1.8.0",
+ "nummer": 10800,
  "neu": [
+  {
+   "version": "1.8.0",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Neues Volk: die Ägypter, mit eigenen Gebäuden, Soldaten, Zaubern und eigener Musik",
+    "Kinder des Flusses: Ihre Bauernhöfe bringen am Wasser bis zu doppelt so viel Korn. Beim Platzieren siehst du, wie viel es an der Stelle ist",
+    "Ihre Häuser brauchen ein Viertel weniger Bretter",
+    "Neue Einheit Speerträger: Er trifft weiter als ein Schwertkämpfer und ist in größeren Gruppen stark",
+    "Auch Computergegner können jetzt Ägypter sein"
+   ]
+  },
   {
    "version": "1.7.5",
    "datum": "31.12.2026",
@@ -119,9 +130,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.7.5.pak",
-  "groesse": 13132637,
-  "sha256": "1db8049287f7f6bd939e4ac7300f8c51a64594fba4179149c3350b4ca4c6375b"
+  "url": "spiel-1.8.0.pak",
+  "groesse": 15956618,
+  "sha256": "baa8f5c672e9f0a5f601e8c3e723f4c51aa8a4b25c2c0beb17bc7ffa46bf56d3"
  },
  "programm": {
   "nummer": 4,
@@ -130,11 +141,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.7.5",
-  "nummer": 10705,
+  "version": "1.8.0",
+  "nummer": 10800,
   "url": "Aschenmark.apk",
-  "groesse": 13259805,
-  "sha256": "b9d2ce7c898b32675642c9a238da76e7b494c959e18168eb5a90bfe5be592914"
+  "groesse": 16040771,
+  "sha256": "57dab1602cccf7033b0e3b520899cc3ce43f3596999f01ca839976d72f3b0ac2"
  },
- "unterschrift": "DjwNWGhE9jNLFw6gKhT2ABypatt2k4VOiVGOZ61rTpJC2L7HxrKjAk88P+EWI0w76zVrqoJK5gGbOFUynWK7AA=="
+ "unterschrift": "NLRNRtNQOD1ooWF1XJohEKZ4eDF1TIchLaFAT6LTx+PcKQScJMDNckxCRriUYB5Cey1c7teUt6Ywbsggx9csDQ=="
 }
