@@ -1,7 +1,17 @@
 {
- "version": "1.10.1",
- "nummer": 11001,
+ "version": "1.11.0",
+ "nummer": 11100,
  "neu": [
+  {
+   "version": "1.11.0",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Neu: Kundschafter. Baue einen Aussichtsturm und schicke ihn los, er deckt nach und nach die Karte auf. Niemand greift ihn an",
+    "Neues Land aufzudecken kostet Proviant, der Weg dorthin nicht. Ist er leer, kehrt er zum Essen von selbst zum Turm zurück",
+    "Er meldet Siedlungen der Gegner und Goldberge; ein Tipp auf die Meldung führt dich hin",
+    "Die Gegner verteilen ihre Angriffe gleichmäßiger auf alle"
+   ]
+  },
   {
    "version": "1.10.1",
    "datum": "31.12.2026",
@@ -178,9 +188,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.10.1.pak",
-  "groesse": 20180028,
-  "sha256": "63942d1a3c621d55386fd40c918bffe02ba0d77d5a12a19a2ce743b691108490"
+  "url": "spiel-1.11.0.pak",
+  "groesse": 20181077,
+  "sha256": "4e828c9fced47c84ef07e5187ed4d4ecd76b49cbb8c213d261957f4122e60e9a"
  },
  "programm": {
   "nummer": 4,
@@ -189,11 +199,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.10.1",
-  "nummer": 11001,
+  "version": "1.11.0",
+  "nummer": 11100,
   "url": "Aschenmark.apk",
-  "groesse": 20201890,
-  "sha256": "8886aa476f9a282cdf9817ca1f1033e2cd93a8a6f4f0c3c86f8fdbba1a8b1233"
+  "groesse": 20204566,
+  "sha256": "ad84344b2174642c415c32c644c938b52ff95fc704fc6b716b8bb7a5f3090a74"
  },
- "unterschrift": "A3mJADge3654omwOS+Um1qV7909cI6F3ZnNtES+jn3vSXKwxp2ukFF8EIAKyt7B5sPM30svjsrcJeSL02YCBDw=="
+ "unterschrift": "M2vV9cIjEzqtbkUEWFr1CMv8nBqjU2phoVyTvIZ+HwOtQHlAa+R08zJzeQPgr6nGmQQolsfl3y2N2PqjwcO9Dg=="
 }
