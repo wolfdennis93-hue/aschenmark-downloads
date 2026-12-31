@@ -1,7 +1,20 @@
 {
- "version": "1.11.2",
- "nummer": 11102,
+ "version": "1.11.3",
+ "nummer": 11103,
  "neu": [
+  {
+   "version": "1.11.3",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Tippst du ein Gebäude an, rückt die Karte so weit, dass das Fenster es nicht mehr verdeckt",
+    "Geologe, Pionier, Gärtner, Fähre, Kundschafter und Zauber melden, wenn es losgeht",
+    "Bogen, Schwert, Hammer, Axt und Spitzhacke sind auf den Symbolen besser zu erkennen",
+    "In der Pause bleibt das Spieltempo ablesbar und lässt sich ändern, ohne dass es weitergeht",
+    "Im Aussichtsturm springt die Karte mit „Kundschafter zeigen“ zu deinem Kundschafter",
+    "In der Lagerhalle steht unter jeder Ware ihr Name",
+    "Schattenkanten bleiben ruhig, wenn du die Karte verschiebst"
+   ]
+  },
   {
    "version": "1.11.2",
    "datum": "31.12.2026",
@@ -210,9 +223,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.11.2.pak",
-  "groesse": 20186483,
-  "sha256": "891f929da78edaa145d397fdac1ff5bbc070e009bafeaf07ff4f9e0e1d1d0b07"
+  "url": "spiel-1.11.3.pak",
+  "groesse": 20187856,
+  "sha256": "f55fe8c39ddfa21161d66b896f1700179ed65b1d8750d27b8008f7c0522c2fe4"
  },
  "programm": {
   "nummer": 4,
@@ -221,11 +234,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.11.2",
-  "nummer": 11102,
+  "version": "1.11.3",
+  "nummer": 11103,
   "url": "Aschenmark.apk",
-  "groesse": 20209938,
-  "sha256": "c5c056da5d9d0087e7a538d7cbf4d1dbd85dca0307683248972336af0f52d78d"
+  "groesse": 20211246,
+  "sha256": "84d8109757fa0c5531f264a33f79cd2d427eee481b11d184d42707ee9059a2a1"
  },
- "unterschrift": "kzhG9+8Gx7fRB1KSr8MPVpIyohWreIsW3QPfgfjwHakttRWhcTErcjNNzTO8Q98w3t8Ac2uABvtN5JmGsYGkDA=="
+ "unterschrift": "vJ0SihDjprecfsHaES0fcXtlG/+G7AvL09Uw/bpZIeRoaI2WMakoe5GYvEGhZ/XtZqq5lrnt3JunYk2DDpbZDg=="
 }
