@@ -1,7 +1,17 @@
 {
- "version": "1.9.0",
- "nummer": 10900,
+ "version": "1.9.1",
+ "nummer": 10901,
  "neu": [
+  {
+   "version": "1.9.1",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Der Sammelpunkt gilt nur noch für neu ausgebildete Soldaten. Nach einem Angriff bleiben deine Truppen dort, wo sie sind, bis du sie woanders hinschickst",
+    "Bogenschützen in Türmen schießen nur noch auf Feinde im eigenen Gebiet, das gilt auch für Gegner",
+    "Nimmst du einen Turm zwischen anderen feindlichen Türmen ein, gehört dir jetzt immer das Land direkt um ihn herum",
+    "Soldaten ohne Befehl laufen Spähern nicht mehr bis ins Feindesland nach"
+   ]
+  },
   {
    "version": "1.9.0",
    "datum": "31.12.2026",
@@ -148,9 +158,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.9.0.pak",
-  "groesse": 20143340,
-  "sha256": "cdb9257a91f7e73da9374fbc923e629d509f1c907218f57b4b6fdbcc8382e0ab"
+  "url": "spiel-1.9.1.pak",
+  "groesse": 20143847,
+  "sha256": "40602219cee63dc7c91a07b36f98c520b6db123f2b2c6536bb80b1cb51533997"
  },
  "programm": {
   "nummer": 4,
@@ -159,11 +169,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.9.0",
-  "nummer": 10900,
+  "version": "1.9.1",
+  "nummer": 10901,
   "url": "Aschenmark.apk",
-  "groesse": 20165062,
-  "sha256": "07651f7b1f3d5c193a69558e643ef14f4e09233900c7834e8bb96599984e4f77"
+  "groesse": 20165918,
+  "sha256": "07b2978d4ef0e2f51ae1705022950f01900a7cccc51172729d5f9872d37ba438"
  },
- "unterschrift": "zVMoW5w42HzclRbyoo1HjKaJu0Dt5rD9BrDba3n1HNk4RGBUwYI0oEGcWezz+8vrec2NTUD/Lu7m8Dsa2jV1Cg=="
+ "unterschrift": "/k3AyXC80YphEUP5UjMglidOzYFkFSntQ1NF4nIIPR7v21z9ZaGrWY3vJWxATgI51Jr0/1KZO3eQ/sPe4uh1Bw=="
 }
