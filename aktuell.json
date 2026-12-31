@@ -95,8 +95,8 @@
  ],
  "paket": {
   "url": "spiel-1.7.2.pak",
-  "groesse": 13129535,
-  "sha256": "4c06f8aee3aa3d79862ce0ea24c0636d878666c5470b3268599576ef84f7b9db"
+  "groesse": 13129516,
+  "sha256": "fb283e5ac9ab8e3572bb406b2ed2abcde2d5a008b23139f949c57b5fa650dd0f"
  },
  "programm": {
   "nummer": 3,
@@ -108,8 +108,8 @@
   "version": "1.7.2",
   "nummer": 10702,
   "url": "Aschenmark.apk",
-  "groesse": 13252441,
-  "sha256": "f6ab27be8069dc978b3e05e7acfd75d226ea0f96841c360d4a2f9fcba37fc05d"
+  "groesse": 13252433,
+  "sha256": "108cd5aea57db1171d5f9727b19773473b8026334144034fc3367433d084875c"
  },
- "unterschrift": "M7SQAm0Edb4IZV8cDxNqzKEQc8E74byEmEO60auMrJONtNvLpAbR3c6mBVFdS8nqE8uiXaVNOlKwlSufalPOCQ=="
+ "unterschrift": "ATBmJEILhxZR4lCruXlBw709eiJHh9dLkqE2UWZmCtoYRzx/v1Ue3K0BgyvnMTlVKlB2G6U7wGyaInpO+wOLCw=="
 }
