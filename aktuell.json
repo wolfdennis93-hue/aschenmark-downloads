@@ -1,7 +1,17 @@
 {
- "version": "1.11.3",
- "nummer": 11103,
+ "version": "1.11.4",
+ "nummer": 11104,
  "neu": [
+  {
+   "version": "1.11.4",
+   "datum": "31.12.2026",
+   "punkte": [
+    "Tippst du knapp neben einen feindlichen Turm, greifen deine Soldaten ihn an",
+    "Soldaten, die neben einem feindlichen Turm stehen oder von dort beschossen werden, greifen ihn von selbst an. Mit „Halten“ bleiben sie stehen",
+    "Soldaten bekämpfen Gegner auf ihrem Weg, statt an ihnen vorbeizulaufen",
+    "Gegnerische Krieger sind auch weit herausgezoomt und bei vielen Bewohnern zu sehen"
+   ]
+  },
   {
    "version": "1.11.3",
    "datum": "31.12.2026",
@@ -223,9 +233,9 @@
   }
  ],
  "paket": {
-  "url": "spiel-1.11.3.pak",
-  "groesse": 20187856,
-  "sha256": "f55fe8c39ddfa21161d66b896f1700179ed65b1d8750d27b8008f7c0522c2fe4"
+  "url": "spiel-1.11.4.pak",
+  "groesse": 20189361,
+  "sha256": "bbbe9fa0ea82a719c6c70a5ec9c2d3910ab6a0a349c19530176b275b54d24c1d"
  },
  "programm": {
   "nummer": 4,
@@ -234,11 +244,11 @@
   "sha256": "8e5a645dadb129d179c105267b880cf5ba07263e7b610dccf9ecc179e02dfb70"
  },
  "android": {
-  "version": "1.11.3",
-  "nummer": 11103,
+  "version": "1.11.4",
+  "nummer": 11104,
   "url": "Aschenmark.apk",
-  "groesse": 20211246,
-  "sha256": "84d8109757fa0c5531f264a33f79cd2d427eee481b11d184d42707ee9059a2a1"
+  "groesse": 20212550,
+  "sha256": "2d97a90af609821ea8396aec0e092de0897154a463652fe921fad569749839b6"
  },
- "unterschrift": "vJ0SihDjprecfsHaES0fcXtlG/+G7AvL09Uw/bpZIeRoaI2WMakoe5GYvEGhZ/XtZqq5lrnt3JunYk2DDpbZDg=="
+ "unterschrift": "gAc5xmVJB8sLXKeL8uwXw/blCvRWDkyGRv6iNUFhM2vW/clvVf6Vy2pGIW2IDrzyHxEMbeBU7yGgGUDg8b58BQ=="
 }
